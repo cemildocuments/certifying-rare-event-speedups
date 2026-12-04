@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite this software when using the implementation or generated benchmarks."
+type: software
+title: "Certifying simulation gains: reproducible experiments"
+version: 1.1.0
+date-released: "2026-12-03"
+license: MIT
+authors:
+  - family-names: Yavas
+    given-names: Cemil Emre
+    orcid: "https://orcid.org/0009-0006-9552-1731"
+    affiliation: "School of Computing, Georgia Southern University"
+    email: "cemil@fairesresearch.org"
+abstract: "Full-cost certification of simulation gains using finite-population confidence sequences, retained audit observations, exact variance-ratio verification, controlled scientific ensembles, strong sequential allocation comparisons, and on-demand solver timing."
+keywords:
+  - rare-event simulation
+  - stratified sampling
+  - multifidelity computation
+  - confidence sequences
+  - finite-population inference
+  - uncertainty quantification

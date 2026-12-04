@@ -1,0 +1,205 @@
+{
+  "pde2d": {
+    "seed": 2026120317,
+    "size": 32768,
+    "design_size": 2048,
+    "dim": 13,
+    "input_distribution": "13 independent Uniform[-1,1] coordinates; first 12 conductivity, last forcing f=1+0.5*x[12]",
+    "equation": "-div(k grad u)=f on unit square, homogeneous Dirichlet boundary; dimensionless",
+    "conductivity": "k=exp(sum_j amplitudes[j]*inputs[j]*cos(pi*p_j*x)*cos(pi*q_j*y))",
+    "modes": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "amplitudes": [
+      0.7,
+      0.6,
+      0.6,
+      0.42426406871192845,
+      0.3,
+      0.3,
+      0.2683281572999747,
+      0.2683281572999747,
+      0.21213203435596423,
+      0.19999999999999998,
+      0.19999999999999998,
+      0.18973665961010275
+    ],
+    "response": "maximum interior nodal solution",
+    "parameters": {
+      "high": {
+        "interior": 64,
+        "spacing": 0.015384615384615385
+      },
+      "accurate": {
+        "interior": 8,
+        "spacing": 0.1111111111111111
+      },
+      "coarse": {
+        "interior": 4,
+        "spacing": 0.2
+      },
+      "refined": {
+        "interior": 128,
+        "spacing": 0.007751937984496124
+      }
+    },
+    "discretization": "symmetric five-point finite difference, harmonic nodal conductivities at interfaces; scipy sparse direct spsolve with COLAMD",
+    "times": {
+      "high": {
+        "seconds": [
+          0.5801098750089295,
+          0.45705833300598897,
+          0.439027292013634
+        ],
+        "median_seconds": 0.45705833300598897,
+        "per_case_seconds": 0.0008926920566523222,
+        "cases": 512
+      },
+      "accurate": {
+        "seconds": [
+          0.013217792002251372,
+          0.012446209002519026,
+          0.01337016699835658
+        ],
+        "median_seconds": 0.013217792002251372,
+        "per_case_seconds": 2.581600000439721e-05,
+        "cases": 512
+      },
+      "coarse": {
+        "seconds": [
+          0.009235374978743494,
+          0.009584207989973947,
+          0.00884858300560154
+        ],
+        "median_seconds": 0.009235374978743494,
+        "per_case_seconds": 1.8037841755358386e-05,
+        "cases": 512
+      }
+    },
+    "serial_times": {
+      "high": {
+        "seconds": [
+          2.5234137089864817,
+          2.490165541996248,
+          2.465317916998174
+        ],
+        "median_seconds": 2.490165541996248,
+        "per_case_seconds": 0.004863604574211422,
+        "cases": 512
+      },
+      "accurate": {
+        "seconds": [
+          0.06646525001269765,
+          0.06522745901020244,
+          0.0645615829853341
+        ],
+        "median_seconds": 0.06522745901020244,
+        "per_case_seconds": 0.00012739738087930164,
+        "cases": 512
+      },
+      "coarse": {
+        "seconds": [
+          0.042654583987314254,
+          0.042784249992109835,
+          0.04231483300100081
+        ],
+        "median_seconds": 0.042654583987314254,
+        "per_case_seconds": 8.330973435022315e-05,
+        "cases": 512
+      }
+    },
+    "generation_seconds": {
+      "high": 28.268741417006822,
+      "accurate": 0.7437680829898454,
+      "coarse": 0.4757711660058703,
+      "design_high": 1.7976456669857726,
+      "refined": 2.5859003749792464
+    },
+    "pool_startup_seconds": 0.1021291250071954,
+    "timing_protocol": "Three warm serial and parallel repeats on 512 independent timing inputs, including assembly/solve/response and worker dispatch; pool startup excluded and reported separately.",
+    "thresholds": {
+      "0.1": 0.14593727986074478,
+      "0.03": 0.1803434008089506,
+      "0.01": 0.19918598121076697,
+      "0.003": 0.214225587570666
+    },
+    "sha256": "9d627a91d14bfe6434c55f47c2e3616421389ef85cb7aa4c57c8c8eb278a4fa0",
+    "refinement_max_abs": 0.00011546951756252755,
+    "refinement_max_relative_to_response": 0.0006059383902441741,
+    "refinement_rel_rmse": 0.0005693201925322433,
+    "refinement_disagreements": {
+      "0.1": 0,
+      "0.03": 0,
+      "0.01": 0,
+      "0.003": 0
+    },
+    "numerical_checks": {
+      "manufactured_max_abs_errors": {
+        "16": 0.002826502882342208,
+        "32": 0.0007538814756862244,
+        "64": 0.00019457581607773555,
+        "128": 4.941827272131327e-05
+      },
+      "matrix_symmetry_max_abs": 0.0,
+      "source_scaling_max_abs_error": 8.326672684688674e-17
+    },
+    "source_sha256": "9ed42b51109a573dc1a64aed3cdc389acf912c4e255e0960a73db419cba13ee9",
+    "environment": {
+      "python": "3.12.1 (v3.12.1:2305ca5144, Dec  7 2023, 17:23:38) [Clang 13.0.0 (clang-1300.0.29.30)]",
+      "numpy": "1.26.3",
+      "scipy": "1.11.4",
+      "os": "Darwin",
+      "architecture": "arm64",
+      "workers": 8,
+      "blas_threads": 1
+    },
+    "elapsed_seconds": 43.91727575002005
+  }
+}

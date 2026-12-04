@@ -1,0 +1,51 @@
+{
+  "status": "passed",
+  "comparison_tolerance": {
+    "relative": 2e-10,
+    "absolute": 2e-12
+  },
+  "runtime_dependent_summary_fields": [
+    "max_allocator_seconds",
+    "median_allocator_seconds",
+    "wall_approval_count"
+  ],
+  "csv_checks": [
+    {
+      "file": "results/summary.csv",
+      "rows": 720,
+      "compared_fields": 44
+    },
+    {
+      "file": "checks/hidden_failure/adaptive_false_approval.csv",
+      "rows": 2634,
+      "compared_fields": 11
+    },
+    {
+      "file": "checks/hidden_failure/clopper_pearson_coverage.csv",
+      "rows": 303,
+      "compared_fields": 6
+    },
+    {
+      "file": "checks/hidden_failure/hidden_failure_results.csv",
+      "rows": 504,
+      "compared_fields": 20
+    },
+    {
+      "file": "checks/hidden_failure/rarity_bound.csv",
+      "rows": 63,
+      "compared_fields": 9
+    }
+  ],
+  "diffusion_numerical_checks": {
+    "manufactured_max_abs_errors": {
+      "16": 0.002826502882342208,
+      "32": 0.0007538814756862244,
+      "64": 0.00019457581607773555,
+      "128": 4.941827272131327e-05
+    },
+    "matrix_symmetry_max_abs": 0.0,
+    "source_scaling_max_abs_error": 8.326672684688674e-17
+  },
+  "regenerated_data": true,
+  "check_only": false
+}

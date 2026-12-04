@@ -1,0 +1,167 @@
+{
+  "purpose": "Recorded measurements underlying the fixed cost_model.json benchmark scenario",
+  "measurements": {
+    "pde2d": {
+      "times": {
+        "high": {
+          "seconds": [
+            0.5801098750089295,
+            0.45705833300598897,
+            0.439027292013634
+          ],
+          "median_seconds": 0.45705833300598897,
+          "per_case_seconds": 0.0008926920566523222,
+          "cases": 512
+        },
+        "accurate": {
+          "seconds": [
+            0.013217792002251372,
+            0.012446209002519026,
+            0.01337016699835658
+          ],
+          "median_seconds": 0.013217792002251372,
+          "per_case_seconds": 2.581600000439721e-05,
+          "cases": 512
+        },
+        "coarse": {
+          "seconds": [
+            0.009235374978743494,
+            0.009584207989973947,
+            0.00884858300560154
+          ],
+          "median_seconds": 0.009235374978743494,
+          "per_case_seconds": 1.8037841755358386e-05,
+          "cases": 512
+        }
+      },
+      "parameters": {
+        "high": {
+          "interior": 64,
+          "spacing": 0.015384615384615385
+        },
+        "accurate": {
+          "interior": 8,
+          "spacing": 0.1111111111111111
+        },
+        "coarse": {
+          "interior": 4,
+          "spacing": 0.2
+        },
+        "refined": {
+          "interior": 128,
+          "spacing": 0.007751937984496124
+        }
+      }
+    },
+    "oscillator": {
+      "times": {
+        "high": {
+          "seconds": [
+            0.5763238340150565,
+            0.5706762079789769,
+            0.5643785409920383
+          ],
+          "median_seconds": 0.5706762079789769,
+          "per_case_seconds": 8.707827880538588e-06
+        },
+        "accurate": {
+          "seconds": [
+            0.06163308399845846,
+            0.059965374995954335,
+            0.06170525000197813
+          ],
+          "median_seconds": 0.06163308399845846,
+          "per_case_seconds": 9.404462280038217e-07
+        },
+        "coarse": {
+          "seconds": [
+            0.05963233398506418,
+            0.060219749982934445,
+            0.061336042010225356
+          ],
+          "median_seconds": 0.060219749982934445,
+          "per_case_seconds": 9.188804623860847e-07
+        }
+      },
+      "parameters": {
+        "high": {
+          "dt": 0.02
+        },
+        "accurate": {
+          "dt": 0.2
+        },
+        "coarse": {
+          "dt": 0.2,
+          "kappa_scale": 0.5
+        },
+        "refined": {
+          "dt": 0.01
+        }
+      }
+    },
+    "epidemic": {
+      "times": {
+        "high": {
+          "seconds": [
+            0.5167741249897517,
+            0.5591914170072414,
+            0.5325958330067806
+          ],
+          "median_seconds": 0.5325958330067806,
+          "per_case_seconds": 8.12676747141694e-06
+        },
+        "accurate": {
+          "seconds": [
+            0.03135770800872706,
+            0.02917012499528937,
+            0.02893833300913684
+          ],
+          "median_seconds": 0.02917012499528937,
+          "per_case_seconds": 4.451007842298793e-07
+        },
+        "coarse": {
+          "seconds": [
+            0.009254500007955357,
+            0.009391333005623892,
+            0.009189791977405548
+          ],
+          "median_seconds": 0.009254500007955357,
+          "per_case_seconds": 1.4121246350029537e-07
+        }
+      },
+      "parameters": {
+        "high": {
+          "dt": 0.05
+        },
+        "accurate": {
+          "dt": 1.0
+        },
+        "coarse": {
+          "dt": 1.0,
+          "euler": true
+        },
+        "refined": {
+          "dt": 0.025
+        }
+      }
+    }
+  },
+  "environment": {
+    "python": "3.12.1 (v3.12.1:2305ca5144, Dec  7 2023, 17:23:38) [Clang 13.0.0 (clang-1300.0.29.30)]",
+    "numpy": "1.26.3",
+    "numba": "0.60.0",
+    "os": "Darwin",
+    "architecture": "arm64",
+    "threads": 10
+  },
+  "diffusion_environment": {
+    "python": "3.12.1 (v3.12.1:2305ca5144, Dec  7 2023, 17:23:38) [Clang 13.0.0 (clang-1300.0.29.30)]",
+    "numpy": "1.26.3",
+    "scipy": "1.11.4",
+    "os": "Darwin",
+    "architecture": "arm64",
+    "workers": 8,
+    "blas_threads": 1
+  },
+  "note": "Simulation regeneration records new local timings in metadata files; the fixed benchmark cost ledger retains these reference coefficients."
+}

@@ -1,0 +1,14 @@
+{
+  "configurations": 48,
+  "replicates_each": 1000,
+  "threads": 8,
+  "parameters": {
+    "m0": 2,
+    "nu0": 2.0,
+    "s0sq": 0.25
+  },
+  "source": "https://arxiv.org/html/2606.08418v1#alg1",
+  "uncertainty": "Across independent replicate clusters, normal Monte Carlo confidence intervals from sample variance of squared errors. One final estimate per cluster. These intervals concern estimated MSE, not finite-sample coverage of the population mean.",
+  "estimator": "Ordinary weighted adaptive stratum means, as Algorithm 1 study; no conditional-variance certificate.",
+  "cost": "Every distinct reference label charged once; full-population cheap screen charged using frozen cost_model.json; no certified runtime gain claimed."
+}

@@ -1,0 +1,17 @@
+{
+  "arguments": {
+    "workers": 8,
+    "replicates": 1000,
+    "production_reps": 10,
+    "models": [
+      "pde2d",
+      "oscillator",
+      "epidemic"
+    ],
+    "output": "summary.csv"
+  },
+  "elapsed_seconds": 2.973352207976859,
+  "configurations": 144,
+  "skipped": [],
+  "source_sha256": "2310eef188a406d3f17e8a0e257209521952242fdef5ccc4b8df033791e8b43c"
+}

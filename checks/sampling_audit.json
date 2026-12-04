@@ -1,0 +1,13 @@
+{
+  "configurations": 144,
+  "audit_replays": 144000,
+  "rectangle_misses": 1703,
+  "upper_bound_exceedances": 66,
+  "upper_bound_exceedances_inside_rectangle": 0,
+  "simulator_work_approvals": 88617,
+  "harmful_approvals": 0,
+  "minimax_upper_neyman_same_allocation": 110454,
+  "neyman_exhaustive_cases": 1000,
+  "audit_and_production_seed_reconstruction": "exact array equality",
+  "status": "passed"
+}

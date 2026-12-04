@@ -1,0 +1,59 @@
+{
+  "status": "passed",
+  "version": "1.1.0",
+  "check_only": true,
+  "fresh_sampling_recomputation": false,
+  "regenerated_data": false,
+  "fixed_audit_study": false,
+  "online_output": null,
+  "csv_checks": [
+    {
+      "file": "revision/results/sequential/summary.csv",
+      "rows": 912,
+      "compared_fields": 28
+    },
+    {
+      "file": "revision/results/sequential_large/summary.csv",
+      "rows": 456,
+      "compared_fields": 28
+    },
+    {
+      "file": "revision/results/ts_neyman/summary.csv",
+      "rows": 48,
+      "compared_fields": 35
+    },
+    {
+      "file": "revision/checks/optional_stopping/results.csv",
+      "rows": 312,
+      "compared_fields": 17
+    },
+    {
+      "file": "revision/checks/sequential_cases/misspecification_raw.csv",
+      "rows": 6000,
+      "compared_fields": 14
+    },
+    {
+      "file": "revision/checks/sequential_cases/misspecification_summary.csv",
+      "rows": 24,
+      "compared_fields": 10
+    },
+    {
+      "file": "revision/checks/sequential_cases/zero_error_scaling.csv",
+      "rows": 126,
+      "compared_fields": 17
+    },
+    {
+      "file": "revision/results/online/efficiency_bootstrap.csv",
+      "rows": 32,
+      "compared_fields": 16
+    }
+  ],
+  "tolerances": {
+    "relative": 2e-10,
+    "absolute": 2e-12
+  },
+  "excluded_runtime_fields": [
+    "simulation_wall_seconds",
+    "threads"
+  ]
+}

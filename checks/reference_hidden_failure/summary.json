@@ -1,0 +1,18 @@
+{
+  "alpha": 0.05,
+  "hidden_cases": 504,
+  "adaptive_cases": 2634,
+  "max_cp_stratum_noncoverage": 0.024051924141810465,
+  "max_hidden_false_approval": 0.0050550891135744385,
+  "max_adaptive_false_approval": 0.0003113572145748569,
+  "hidden_ideal_approvals": 37,
+  "hidden_ideal_cases": 63,
+  "elapsed_seconds": 11.994507875002455,
+  "workers": 2,
+  "created_utc": "2026-12-03T22:23:02.561087+00:00",
+  "numpy": "1.26.3",
+  "scipy": "1.11.4",
+  "source_sha256": "8f675767c5ad771d3d41c3611766037942eb1ee2c611f0eeb638d2f55778f683",
+  "certificate_sha256": "f0384b8507fa810885b56e783507c5a65647b1b33c21f53cab7c9595353cfa6f",
+  "probability_computation": "Exact finite binomial outcome enumeration; PMFs and beta quantiles evaluated in floating point; certificate quadratic upper checked using rational arithmetic."
+}

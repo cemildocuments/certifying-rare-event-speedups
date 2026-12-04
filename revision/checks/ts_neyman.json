@@ -1,0 +1,63 @@
+{
+  "algorithm": "Morikawa et al. 2026 Algorithm 1",
+  "parameters": {
+    "m0": 2,
+    "nu0": 2.0,
+    "s0sq": 0.25
+  },
+  "small_population_checks": [
+    {
+      "populations": [
+        8,
+        12
+      ],
+      "events": [
+        2,
+        7
+      ],
+      "budget": 8,
+      "exact": {
+        "mass": 1.0000000000000002,
+        "mean": 0.4466069758212291,
+        "bias": -0.00339302417877097,
+        "mse": 0.0211312725393155,
+        "second_error_variance": 0.0007750237020640646,
+        "states": 72
+      },
+      "replicates": 20000,
+      "mc_bias": -0.0013048333333333425,
+      "mc_mse": 0.02114832277777778,
+      "mean_check_z": 2.030737764272179,
+      "mse_check_z": 0.08661397354290876
+    },
+    {
+      "populations": [
+        9,
+        7
+      ],
+      "events": [
+        0,
+        3
+      ],
+      "budget": 10,
+      "exact": {
+        "mass": 1.0000000000000002,
+        "mean": 0.1850349089794529,
+        "bias": -0.00246509102054714,
+        "mse": 0.0029573600975825684,
+        "second_error_variance": 2.3049356573550287e-05,
+        "states": 17
+      },
+      "replicates": 20000,
+      "mc_bias": -0.0017899479166666673,
+      "mc_mse": 0.002958623318142362,
+      "mean_check_z": 1.7562664940446242,
+      "mse_check_z": 0.03721043782884479
+    }
+  ],
+  "full_census_exact": true,
+  "constant_population_exact": true,
+  "thread_count_reproducible": true,
+  "known_variance_greedy_matches_exhaustive": true,
+  "seed": 726051
+}

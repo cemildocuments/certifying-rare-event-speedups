@@ -1,0 +1,62 @@
+{
+  "started_utc": "2026-12-04T00:14:04.626958+00:00",
+  "seed": 20261204,
+  "size": 8192,
+  "budget": 2048,
+  "repetitions": 20,
+  "workers": 8,
+  "blas_threads": 1,
+  "methods": [
+    "direct",
+    "unaudited_proportional",
+    "fixed_certified",
+    "fixed_certified_hg",
+    "fixed_plugin",
+    "adaptive",
+    "proportional",
+    "adaptive_plugin"
+  ],
+  "fixed_audit": 512,
+  "max_audit": null,
+  "thresholds": {
+    "0.03": 0.1803434008089506,
+    "0.003": 0.214225587570666
+  },
+  "threshold_design_size": 2048,
+  "threshold_design_seed": 2026120317,
+  "threshold_source_sha256": "2aa62e45f6778a229b3d9e9456ecb6751def60fa1e94041f12ff3892131fea00",
+  "cost_model": {
+    "high": 0.0008926920566523222,
+    "accurate": 2.581600000439721e-05,
+    "coarse": 1.8037841755358386e-05
+  },
+  "cost_model_sha256": "0eea7c766ec44b9888aa8d0dc85e2db0674bbdd48b14e3755923df668a9f8bcb",
+  "primary_timing_label": "warm-pool complete pipeline",
+  "pool_startup_and_warmup_seconds": 0.2636085409903899,
+  "pool_warmup_amortization_per_run_seconds": 0.0004118883452974842,
+  "cold_sensitivity_runs": 12,
+  "cold_proportional_selection": "Added after the separate offline schedule comparison favored proportional acquisition, before any online timing was observed.",
+  "cold_sensitivity_protocol": "One direct, adaptive, and proportional run per condition with freshly created worker pools, including creation, lazy startup, solving, and teardown; no explicit warm-up.",
+  "offline_validation_seconds": 7.44459004199598,
+  "timed_runs_and_output_seconds": 1194.1719667089928,
+  "total_session_seconds": 1226.2729659159959,
+  "queries_per_run_cache": true,
+  "offline_labels_available_during_online_runs": false,
+  "online_offline_max_response_difference": 0.0,
+  "timing_protocol": "Warm-pool complete pipeline. Persistent warmed worker pool; randomized condition and method order within paired repetitions; each run includes screening, audit simulation, confidence-sequence evaluation, allocation, production simulation and estimation. Output writing, warm-up, and final offline validation are excluded and reported separately.",
+  "statistical_target": "Conditional design variance for this finite ensemble; the exact observed audit sum is retained and remaining labels are sampled without replacement.",
+  "runtime_comparison": "Fixed simulator-work budgets with frozen coarse/high cost ratios; wall times are measured outcomes, not equal-wall-time constraints.",
+  "environment": {
+    "python": "3.12.1 (v3.12.1:2305ca5144, Dec  7 2023, 17:23:38) [Clang 13.0.0 (clang-1300.0.29.30)]",
+    "numpy": "1.26.3",
+    "scipy": "1.11.4",
+    "os": "Darwin",
+    "architecture": "arm64"
+  },
+  "sources": {
+    "online_benchmark.py": "03861fea921bb7c4571ed11d645432c792fd9d6b06c69a2e7f8b1af3c88c08ab",
+    "pde2d.py": "9ed42b51109a573dc1a64aed3cdc389acf912c4e255e0960a73db419cba13ee9",
+    "audit_policy.py": "213213c70f1f918bc1d70e011b8ac0a3b4ba9b08c7546772aeff54f1838bcb3f",
+    "sequential_certificate.py": "eef659c06d9ef16b453766a5cd509184808d1c62f3e4e87a6ba52926d8ba58db"
+  }
+}

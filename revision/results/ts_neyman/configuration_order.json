@@ -1,0 +1,194 @@
+[
+  {
+    "configuration": "pde2d_accurate_p0.1_b0.25",
+    "row": 0
+  },
+  {
+    "configuration": "pde2d_accurate_p0.1_b0.5",
+    "row": 1
+  },
+  {
+    "configuration": "pde2d_accurate_p0.03_b0.25",
+    "row": 2
+  },
+  {
+    "configuration": "pde2d_accurate_p0.03_b0.5",
+    "row": 3
+  },
+  {
+    "configuration": "pde2d_accurate_p0.01_b0.25",
+    "row": 4
+  },
+  {
+    "configuration": "pde2d_accurate_p0.01_b0.5",
+    "row": 5
+  },
+  {
+    "configuration": "pde2d_accurate_p0.003_b0.25",
+    "row": 6
+  },
+  {
+    "configuration": "pde2d_accurate_p0.003_b0.5",
+    "row": 7
+  },
+  {
+    "configuration": "pde2d_coarse_p0.1_b0.25",
+    "row": 8
+  },
+  {
+    "configuration": "pde2d_coarse_p0.1_b0.5",
+    "row": 9
+  },
+  {
+    "configuration": "pde2d_coarse_p0.03_b0.25",
+    "row": 10
+  },
+  {
+    "configuration": "pde2d_coarse_p0.03_b0.5",
+    "row": 11
+  },
+  {
+    "configuration": "pde2d_coarse_p0.01_b0.25",
+    "row": 12
+  },
+  {
+    "configuration": "pde2d_coarse_p0.01_b0.5",
+    "row": 13
+  },
+  {
+    "configuration": "pde2d_coarse_p0.003_b0.25",
+    "row": 14
+  },
+  {
+    "configuration": "pde2d_coarse_p0.003_b0.5",
+    "row": 15
+  },
+  {
+    "configuration": "oscillator_accurate_p0.1_b0.25",
+    "row": 16
+  },
+  {
+    "configuration": "oscillator_accurate_p0.1_b0.5",
+    "row": 17
+  },
+  {
+    "configuration": "oscillator_accurate_p0.03_b0.25",
+    "row": 18
+  },
+  {
+    "configuration": "oscillator_accurate_p0.03_b0.5",
+    "row": 19
+  },
+  {
+    "configuration": "oscillator_accurate_p0.01_b0.25",
+    "row": 20
+  },
+  {
+    "configuration": "oscillator_accurate_p0.01_b0.5",
+    "row": 21
+  },
+  {
+    "configuration": "oscillator_accurate_p0.003_b0.25",
+    "row": 22
+  },
+  {
+    "configuration": "oscillator_accurate_p0.003_b0.5",
+    "row": 23
+  },
+  {
+    "configuration": "oscillator_coarse_p0.1_b0.25",
+    "row": 24
+  },
+  {
+    "configuration": "oscillator_coarse_p0.1_b0.5",
+    "row": 25
+  },
+  {
+    "configuration": "oscillator_coarse_p0.03_b0.25",
+    "row": 26
+  },
+  {
+    "configuration": "oscillator_coarse_p0.03_b0.5",
+    "row": 27
+  },
+  {
+    "configuration": "oscillator_coarse_p0.01_b0.25",
+    "row": 28
+  },
+  {
+    "configuration": "oscillator_coarse_p0.01_b0.5",
+    "row": 29
+  },
+  {
+    "configuration": "oscillator_coarse_p0.003_b0.25",
+    "row": 30
+  },
+  {
+    "configuration": "oscillator_coarse_p0.003_b0.5",
+    "row": 31
+  },
+  {
+    "configuration": "epidemic_accurate_p0.1_b0.25",
+    "row": 32
+  },
+  {
+    "configuration": "epidemic_accurate_p0.1_b0.5",
+    "row": 33
+  },
+  {
+    "configuration": "epidemic_accurate_p0.03_b0.25",
+    "row": 34
+  },
+  {
+    "configuration": "epidemic_accurate_p0.03_b0.5",
+    "row": 35
+  },
+  {
+    "configuration": "epidemic_accurate_p0.01_b0.25",
+    "row": 36
+  },
+  {
+    "configuration": "epidemic_accurate_p0.01_b0.5",
+    "row": 37
+  },
+  {
+    "configuration": "epidemic_accurate_p0.003_b0.25",
+    "row": 38
+  },
+  {
+    "configuration": "epidemic_accurate_p0.003_b0.5",
+    "row": 39
+  },
+  {
+    "configuration": "epidemic_coarse_p0.1_b0.25",
+    "row": 40
+  },
+  {
+    "configuration": "epidemic_coarse_p0.1_b0.5",
+    "row": 41
+  },
+  {
+    "configuration": "epidemic_coarse_p0.03_b0.25",
+    "row": 42
+  },
+  {
+    "configuration": "epidemic_coarse_p0.03_b0.5",
+    "row": 43
+  },
+  {
+    "configuration": "epidemic_coarse_p0.01_b0.25",
+    "row": 44
+  },
+  {
+    "configuration": "epidemic_coarse_p0.01_b0.5",
+    "row": 45
+  },
+  {
+    "configuration": "epidemic_coarse_p0.003_b0.25",
+    "row": 46
+  },
+  {
+    "configuration": "epidemic_coarse_p0.003_b0.5",
+    "row": 47
+  }
+]

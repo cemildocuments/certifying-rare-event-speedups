@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "sequential": {
+    "sequential": {
+      "configurations": 48,
+      "method_rows": 912
+    },
+    "sequential_large": {
+      "configurations": 24,
+      "method_rows": 456
+    }
+  },
+  "independent_variance_rows": 1296,
+  "independent_variance_paths": 1296000,
+  "ts_neyman_configurations": 48,
+  "purpose": "Reconstruction from generated populations and per-path stored observations; includes uncertified paths and independent direct-SRS denominators."
+}

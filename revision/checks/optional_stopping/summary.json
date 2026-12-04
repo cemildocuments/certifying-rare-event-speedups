@@ -1,0 +1,23 @@
+{
+  "alpha": 0.05,
+  "rows": 312,
+  "configurations": 8,
+  "fast_rule_checks": 480,
+  "elapsed_seconds": 75.85965712502366,
+  "maxima": {
+    "spike": {
+      "false_approval_probability": 0.02048284627975579,
+      "anytime_noncoverage": 0.04236635178172534
+    },
+    "uniform": {
+      "false_approval_probability": 2.1929968187562355e-05,
+      "anytime_noncoverage": 0.03991606961118675
+    },
+    "fixed": {
+      "false_approval_probability": 0.022204647587998907,
+      "anytime_noncoverage": 0.4660559166315521
+    }
+  },
+  "source_sha256": "e91e48d8932c89633cf26e9a2ba16c8d58ee411ea6074638ec51d2a44f0c761f",
+  "computation": "Dynamic programming over every feasible without-replacement audit count path; probability arithmetic is floating point. Fixed-time intervals deliberately reused at every prefix; negative stratum alone receives alpha=.05 because positive stratum is fully audited."
+}

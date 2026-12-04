@@ -1,0 +1,170 @@
+{
+  "model": "pde2d_large",
+  "seed": 2026120329,
+  "size": 131072,
+  "design_size": 32768,
+  "dim": 13,
+  "thresholds": {
+    "0.1": 0.1462370211215607,
+    "0.03": 0.18319517683196743,
+    "0.01": 0.20416426752017286,
+    "0.003": 0.21802159307690253,
+    "0.001": 0.22801977339794657,
+    "0.0003": 0.23632011480539775
+  },
+  "event_counts": {
+    "0.1": 13357,
+    "0.03": 3882,
+    "0.01": 1286,
+    "0.003": 427,
+    "0.001": 148,
+    "0.0003": 48
+  },
+  "grids": {
+    "high": 64,
+    "accurate": 8,
+    "coarse": 4,
+    "refined": 128
+  },
+  "input_distribution": "13 independent Uniform[-1,1] coordinates; separate SeedSequence child streams for ensemble and threshold design",
+  "equation": "-div(k grad u)=1+0.5*a13 on unit square, homogeneous Dirichlet boundaries",
+  "conductivity_modes": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      3,
+      1
+    ]
+  ],
+  "conductivity_amplitudes": [
+    0.7,
+    0.6,
+    0.6,
+    0.42426406871192845,
+    0.3,
+    0.3,
+    0.2683281572999747,
+    0.2683281572999747,
+    0.21213203435596423,
+    0.19999999999999998,
+    0.19999999999999998,
+    0.18973665961010275
+  ],
+  "refinement": {
+    "outcome_unselected": {
+      "cases": 2048,
+      "max_absolute_error": 0.00011358843425521292,
+      "max_relative_error": 0.0006315295567270049,
+      "relative_rmse_to_sd": 0.000577170551838786,
+      "threshold_label_changes": {
+        "0.1": 0,
+        "0.03": 0,
+        "0.01": 0,
+        "0.003": 0,
+        "0.001": 0,
+        "0.0003": 0
+      }
+    },
+    "largest_001_fraction": {
+      "cases": 132,
+      "max_absolute_error": 0.00012491694716199042,
+      "max_relative_error": 0.0005250911385915841,
+      "relative_rmse_to_sd": 0.010829798041428793,
+      "threshold_label_changes": {
+        "0.1": 0,
+        "0.03": 0,
+        "0.01": 0,
+        "0.003": 0,
+        "0.001": 0,
+        "0.0003": 0
+      }
+    },
+    "combined": {
+      "cases": 2178,
+      "max_absolute_error": 0.00012491694716199042,
+      "max_relative_error": 0.0006315295567270049,
+      "relative_rmse_to_sd": 0.0005008107918436493,
+      "threshold_label_changes": {
+        "0.1": 0,
+        "0.03": 0,
+        "0.01": 0,
+        "0.003": 0,
+        "0.001": 0,
+        "0.0003": 0
+      }
+    }
+  },
+  "numerical_checks": {
+    "manufactured_max_abs_errors": {
+      "16": 0.002826502882342208,
+      "32": 0.0007538814756862244,
+      "64": 0.00019457581607773555,
+      "128": 4.941827272131327e-05
+    },
+    "matrix_symmetry_max_abs": 0.0,
+    "source_scaling_max_abs_error": 8.326672684688674e-17
+  },
+  "refinement_design": "First2048 input indices are outcome-unselected; separate extreme check includes all ceil(0.001*N) largest high-grid responses. Combined indices are their union.",
+  "generation_seconds": {
+    "high": 113.89152170799207,
+    "accurate": 3.1460332499991637,
+    "coarse": 1.8965026669902727,
+    "design_high": 28.23422416698304,
+    "refined": 11.217272207984934
+  },
+  "elapsed_seconds": 159.0418250419898,
+  "cost_scenario": "The original frozen cost_model.json is retained for statistical comparisons; generation timings are provenance only.",
+  "workers": 8,
+  "blas_threads": 1,
+  "python": "3.12.1 (v3.12.1:2305ca5144, Dec  7 2023, 17:23:38) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "numpy": "1.26.3",
+  "scipy": "1.11.4",
+  "system": "Darwin",
+  "architecture": "arm64",
+  "created_utc": "2026-12-04T00:02:31.914994+00:00",
+  "data_sha256": "9813304743163cfbd4f5d3f233e0792f460089eb88aa58412a82db6d923c2da7",
+  "generator_sha256": "68e4a61be0dd173f5f27a8fdee37f566fe5db447f79391b9381460dc5d9c9376",
+  "solver_sha256": "9ed42b51109a573dc1a64aed3cdc389acf912c4e255e0960a73db419cba13ee9"
+}

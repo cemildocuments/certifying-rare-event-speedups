@@ -1,0 +1,16 @@
+{
+  "status": "pass",
+  "warm_runs": 640,
+  "cold_runs": 12,
+  "reconstructed_high_queries": 1220844,
+  "independently_seed_reconstructed": true,
+  "duplicates": 0,
+  "budget_violations": 0,
+  "maximum_estimate_difference": 0.0,
+  "maximum_variance_difference": 1.6940658945086007e-21,
+  "certified_approvals_including_cold": 146,
+  "harmful_approvals_including_cold": 0,
+  "returned_bound_violations_including_cold": 0,
+  "summary_rows_recomputed": 32,
+  "source_sha256": "6d10113d8356bbb6afe4056a0b46ac0b13d76eb2a30ebb9d79eba3ba3dc423c0"
+}

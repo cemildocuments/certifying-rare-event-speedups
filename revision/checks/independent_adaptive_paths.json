@@ -1,0 +1,191 @@
+{
+  "population_sizes": [
+    60,
+    60
+  ],
+  "budget": 60,
+  "screen_cost": 2,
+  "results": [
+    {
+      "K": [
+        0,
+        60
+      ],
+      "policy": "adaptive",
+      "paths": 1,
+      "approved_mass": 0.0,
+      "false_approval_mass": 0.0,
+      "ever_excluded_mass": 0.0,
+      "mass": 1.0,
+      "mean_ratio": 0.0,
+      "mean_audit": 29.0,
+      "max_stages": 2
+    },
+    {
+      "K": [
+        0,
+        60
+      ],
+      "policy": "proportional",
+      "paths": 1,
+      "approved_mass": 0.0,
+      "false_approval_mass": 0.0,
+      "ever_excluded_mass": 0.0,
+      "mass": 1.0,
+      "mean_ratio": 0.0,
+      "mean_audit": 29.0,
+      "max_stages": 2
+    },
+    {
+      "K": [
+        0,
+        60
+      ],
+      "policy": "adaptive_uniform",
+      "paths": 1,
+      "approved_mass": 0.0,
+      "false_approval_mass": 0.0,
+      "ever_excluded_mass": 0.0,
+      "mass": 1.0,
+      "mean_ratio": 0.0,
+      "mean_audit": 29.0,
+      "max_stages": 2
+    },
+    {
+      "K": [
+        3,
+        56
+      ],
+      "policy": "adaptive",
+      "paths": 66,
+      "approved_mass": 0.0,
+      "false_approval_mass": 0.0,
+      "ever_excluded_mass": 0.0001435499912844648,
+      "mass": 1.0,
+      "mean_ratio": 0.3602004261070464,
+      "mean_audit": 29.0,
+      "max_stages": 2
+    },
+    {
+      "K": [
+        3,
+        56
+      ],
+      "policy": "proportional",
+      "paths": 50,
+      "approved_mass": 0.0,
+      "false_approval_mass": 0.0,
+      "ever_excluded_mass": 0.0001435499912844648,
+      "mass": 1.0,
+      "mean_ratio": 0.3656395730395585,
+      "mean_audit": 29.0,
+      "max_stages": 2
+    },
+    {
+      "K": [
+        3,
+        56
+      ],
+      "policy": "adaptive_uniform",
+      "paths": 66,
+      "approved_mass": 0.0,
+      "false_approval_mass": 0.0,
+      "ever_excluded_mass": 0.0017797849766873891,
+      "mass": 1.0,
+      "mean_ratio": 0.3591097073399562,
+      "mean_audit": 29.0,
+      "max_stages": 2
+    },
+    {
+      "K": [
+        12,
+        48
+      ],
+      "policy": "adaptive",
+      "paths": 733,
+      "approved_mass": 0.0,
+      "false_approval_mass": 0.0,
+      "ever_excluded_mass": 0.006067349181110684,
+      "mass": 1.0,
+      "mean_ratio": 1.0434952217309017,
+      "mean_audit": 28.99999999999999,
+      "max_stages": 2
+    },
+    {
+      "K": [
+        12,
+        48
+      ],
+      "policy": "proportional",
+      "paths": 729,
+      "approved_mass": 0.0,
+      "false_approval_mass": 0.0,
+      "ever_excluded_mass": 0.0038218322772158066,
+      "mass": 1.0,
+      "mean_ratio": 1.0480355808578674,
+      "mean_audit": 29.0,
+      "max_stages": 2
+    },
+    {
+      "K": [
+        12,
+        48
+      ],
+      "policy": "adaptive_uniform",
+      "paths": 733,
+      "approved_mass": 0.0,
+      "false_approval_mass": 0.0,
+      "ever_excluded_mass": 0.000892464201023284,
+      "mass": 1.0,
+      "mean_ratio": 1.043452131411669,
+      "mean_audit": 28.99999999999999,
+      "max_stages": 2
+    },
+    {
+      "K": [
+        30,
+        30
+      ],
+      "policy": "adaptive",
+      "paths": 1134,
+      "approved_mass": 0.0,
+      "false_approval_mass": 0.0,
+      "ever_excluded_mass": 0.006046413762423822,
+      "mass": 1.0,
+      "mean_ratio": 1.6374186772897108,
+      "mean_audit": 28.99999999999997,
+      "max_stages": 2
+    },
+    {
+      "K": [
+        30,
+        30
+      ],
+      "policy": "proportional",
+      "paths": 1134,
+      "approved_mass": 0.0,
+      "false_approval_mass": 0.0,
+      "ever_excluded_mass": 0.005424373502350225,
+      "mass": 1.0,
+      "mean_ratio": 1.6371645569434794,
+      "mean_audit": 28.999999999999968,
+      "max_stages": 2
+    },
+    {
+      "K": [
+        30,
+        30
+      ],
+      "policy": "adaptive_uniform",
+      "paths": 1134,
+      "approved_mass": 0.0,
+      "false_approval_mass": 0.0,
+      "ever_excluded_mass": 0.010486705955716337,
+      "mass": 1.0,
+      "mean_ratio": 1.6374186761151595,
+      "mean_audit": 28.99999999999997,
+      "max_stages": 2
+    }
+  ],
+  "elapsed_seconds": 12.263083499972709
+}

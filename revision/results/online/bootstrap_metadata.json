@@ -1,0 +1,30 @@
+{
+  "seed": 2026120341,
+  "resamples": 5000,
+  "confidence_level": 0.95,
+  "interval": "Percentile interval with linear quantiles",
+  "resampling_unit": "Independent repetition block within condition; common indices across every method and its direct comparator",
+  "statistic": "E[V]*E[T]/(V_direct*E[T_direct]), estimated using replicate means",
+  "target": "Finite-ensemble conditional design variance and warm-pool complete-pipeline runtime",
+  "block_shapes": {
+    "0": [
+      5000,
+      20
+    ],
+    "1": [
+      5000,
+      20
+    ],
+    "2": [
+      5000,
+      20
+    ],
+    "3": [
+      5000,
+      20
+    ]
+  },
+  "summary_rows": 32,
+  "source_data_sha256": "6483b5b089577ff6b5f0d03a16cac0705426b3dfc2e9694edd13e2f6bf2bb890",
+  "analysis_source_sha256": "9ba8ea766f39adbc1d61e93a7eaba38cb56ac3519649a46f9d38adb2607439df"
+}
